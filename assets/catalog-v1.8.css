@@ -1,0 +1,9 @@
+@media (min-width: 961px) {
+ .game-grid {grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px}
+ .game-card h3 {font-size: clamp(23px,2.2vw,27px);margin-inline: 0}
+ .game-card .game-meta {font-size:17px}
+ .game-card .rom-source-box {margin-inline: 2px}
+}
+@media (min-width:761px) and (max-width:960px) {
+ .game-grid .game-card:last-child:nth-child(odd) {grid-column:1/-1; width:calc(50% - 13px); justify-self:center}
+}
